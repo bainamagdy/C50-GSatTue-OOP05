@@ -250,5 +250,12 @@ namespace C50_GSatTue_OOP01
 
 
         #endregion
+
+        #region OOP05,PART02,Q10
+        partial void OnTrackingStatusChanged(string newStatus)
+        {
+            Console.WriteLine($"Tracking status changed to: {newStatus}");
+        }
+        #endregion
     }
 }

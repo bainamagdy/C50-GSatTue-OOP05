@@ -169,6 +169,13 @@ extraShipment.UpdateTrackingStatus(Status.OutForDelivery);
 Console.WriteLine(extraShipment.GetTrackingStatus());
 #endregion
 
+#region OOP05,PART02,Q10
+DeliveryUtilities.PrintSeparator();
+Console.WriteLine("Partial Method");
+extraShipment.UpdateTrackingStatus(Status.Delivered);
+Console.WriteLine(extraShipment.GetTrackingStatus());
+#endregion
+
 #endregion
 #region OOP04 , PART01 ,Q01
 //a) What is Abstraction in Object-Oriented Programming?
