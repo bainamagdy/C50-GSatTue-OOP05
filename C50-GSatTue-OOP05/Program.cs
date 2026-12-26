@@ -2,6 +2,7 @@ using C50_GSatTue_OOP01;
 using C50_GSatTue_OOP02;
 using C50_GSatTue_OOP03;
 using C50_GSatTue_OOP04;
+using C50_GSatTue_OOP05;
 using System.Xml.Linq;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 #region  PART01,Q01
@@ -58,28 +59,28 @@ d1.AddShipment(internationalShipment);
 
 
 
-Console.WriteLine("==========================================");
-Console.WriteLine("Delivery Center");
-Console.WriteLine("==========================================");
+#region OOP05,PART02,Q07
+DeliveryUtilities.PrintSystemTitle();
+#endregion
 
 d1.PrintAllShipments();
 
 
-Console.WriteLine("==========================================");
+DeliveryUtilities.PrintSeparator();
 Console.WriteLine("Tracking Status");
 ITrackable[] trackableShipments = { shipment1, expressShipment, internationalShipment };
 d1.PrintTrackingStatuses(trackableShipments);
 
-Console.WriteLine("==========================================");
+DeliveryUtilities.PrintSeparator();
 Console.WriteLine("Insurance");
 IInsurable[] insurableShipments = { shipment1, expressShipment, internationalShipment };
 d1.PrintTrackingStatuses(insurableShipments);
 
-Console.WriteLine("==========================================");
+DeliveryUtilities.PrintSeparator();
 Console.WriteLine("Interface Polymorphism Demonstrated Successfully.");
 
 #region OOP05,PART02,Q01
-Console.WriteLine("==========================================");
+DeliveryUtilities.PrintSeparator();
 Console.WriteLine("Assignment vs. Copy");
 
 // Assignment: shipment1 and shipment2 reference the same object.
@@ -98,7 +99,7 @@ Console.WriteLine($"shipment1 and shipment3 same object: {ReferenceEquals(shipme
 #endregion
 
 #region OOP05,PART02,Q02
-Console.WriteLine("==========================================");
+DeliveryUtilities.PrintSeparator();
 Console.WriteLine("Shallow Copy");
 
 Shipment shallowCopy = shipment1.ShallowCopy();
@@ -119,7 +120,7 @@ Console.WriteLine($"After change - shallowCopy address: {shallowCopy.Destination
 #endregion
 
 #region OOP05,PART02,Q03
-Console.WriteLine("==========================================");
+DeliveryUtilities.PrintSeparator();
 Console.WriteLine("Deep Copy");
 
 StandardShipment originalShipment = new StandardShipment(
@@ -136,7 +137,7 @@ Console.WriteLine($"Same DeliveryAddress object? {ReferenceEquals(originalShipme
 #endregion
 
 #region OOP05,PART02,Q04
-Console.WriteLine("==========================================");
+DeliveryUtilities.PrintSeparator();
 Console.WriteLine("Static Field - TotalShipmentsCreated");
 Console.WriteLine($"Total shipments created so far: {Shipment.TotalShipmentsCreated}");
 
@@ -147,7 +148,7 @@ Console.WriteLine($"Total shipments created after adding SH005: {Shipment.TotalS
 #endregion
 
 #region OOP05,PART02,Q06
-Console.WriteLine("==========================================");
+DeliveryUtilities.PrintSeparator();
 Console.WriteLine($"Total Shipments Created : {Shipment.GetTotalShipmentsCreated()}");
 #endregion
 
