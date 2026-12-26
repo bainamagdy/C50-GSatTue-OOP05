@@ -157,8 +157,10 @@ namespace C50_GSatTue_OOP01
             if (newFee > 0) DeliveryFee = newFee;
         }
 
+        #region OOP05,PART02,Q01
         // A derived shipment creates a new object of its own type.
         public abstract Shipment CopyShipment();
+        #endregion
 
         //public virtual void PrintShipment()
         //{

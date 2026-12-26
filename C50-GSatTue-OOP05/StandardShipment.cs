@@ -32,11 +32,13 @@ namespace C50_GSatTue_OOP02
             Console.WriteLine($"Estimated Cost: {EstimatedCost} EGP");
         }
 
+        #region OOP05,PART02,Q01
         public override Shipment CopyShipment()
         {
             return new StandardShipment(TrackingCode, Description, Weight, DeliveryFee,
                 Destination.City, Destination.Street, Destination.BuildingNumber, TrackingStatus);
         }
+        #endregion
 
         public string GetTrackingStatus()
         {

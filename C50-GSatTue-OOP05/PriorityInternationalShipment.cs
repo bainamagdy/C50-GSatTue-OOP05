@@ -23,12 +23,14 @@ namespace C50_GSatTue_OOP03
 
         }
 
+        #region OOP05,PART02,Q01
         public override Shipment CopyShipment()
         {
             return new PriorityInternationalShipment(TrackingCode, Description, Weight, DeliveryFee,
                 Destination.City, Destination.Street, Destination.BuildingNumber,
                 CustomsFee, DestinationCountry, TrackingStatus);
         }
+        #endregion
 
     }
 }

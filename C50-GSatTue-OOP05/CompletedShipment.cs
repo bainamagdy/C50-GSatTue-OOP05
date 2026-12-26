@@ -26,11 +26,13 @@ namespace C50_GSatTue_OOP03
 
         public override decimal EstimatedCost => DeliveryFee + (Weight * 5);
 
+        #region OOP05,PART02,Q01
         public override Shipment CopyShipment()
         {
             return new CompletedShipment(TrackingCode, Description, Weight, DeliveryFee,
                 Destination.City, Destination.Street, Destination.BuildingNumber, TrackingStatus);
         }
+        #endregion
 
         public string GetTrackingStatus()
         {

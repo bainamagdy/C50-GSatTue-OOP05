@@ -70,12 +70,14 @@ namespace C50_GSatTue_OOP02
             Console.WriteLine($"Estimated Cost : {EstimatedCost} EGP");
         }
 
+        #region OOP05,PART02,Q01
         public override Shipment CopyShipment()
         {
             return new InternationalShipment(TrackingCode, Description, Weight, DeliveryFee,
                 Destination.City, Destination.Street, Destination.BuildingNumber,
                 CustomsFee, DestinationCountry, TrackingStatus);
         }
+        #endregion
         #endregion
         #region PART02,Q09
 //        9 Sealed Method

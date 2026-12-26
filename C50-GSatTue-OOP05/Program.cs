@@ -78,13 +78,14 @@ d1.PrintTrackingStatuses(insurableShipments);
 Console.WriteLine("==========================================");
 Console.WriteLine("Interface Polymorphism Demonstrated Successfully.");
 
+#region OOP05,PART02,Q01
 Console.WriteLine("==========================================");
 Console.WriteLine("Assignment vs. Copy");
 
-// This is an assignment: both variables point to the same object.
+// Assignment: shipment1 and shipment2 reference the same object.
 Shipment shipment2 = shipment1;
 
-// This creates a separate object with the same shipment data.
+// CopyShipment creates a separate object with the same values.
 Shipment shipment3 = shipment1.CopyShipment();
 
 shipment2.Description = "Laptop (changed through shipment2)";
@@ -94,6 +95,7 @@ Console.WriteLine($"shipment2 description: {shipment2.Description}");
 Console.WriteLine($"shipment3 description: {shipment3.Description}");
 Console.WriteLine($"shipment1 and shipment2 same object: {ReferenceEquals(shipment1, shipment2)}");
 Console.WriteLine($"shipment1 and shipment3 same object: {ReferenceEquals(shipment1, shipment3)}");
+#endregion
 
 
 #endregion
