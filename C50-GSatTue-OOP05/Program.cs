@@ -135,6 +135,17 @@ Console.WriteLine($"Same Shipment object? {ReferenceEquals(originalShipment, dee
 Console.WriteLine($"Same DeliveryAddress object? {ReferenceEquals(originalShipment.Destination, deepCopy.Destination)}");
 #endregion
 
+#region OOP05,PART02,Q04
+Console.WriteLine("==========================================");
+Console.WriteLine("Static Field - TotalShipmentsCreated");
+Console.WriteLine($"Total shipments created so far: {Shipment.TotalShipmentsCreated}");
+
+StandardShipment extraShipment = new StandardShipment(
+    "SH005", "Keyboard", 1, 40, "Cairo", "Heliopolis", 5, Status.Ready);
+
+Console.WriteLine($"Total shipments created after adding SH005: {Shipment.TotalShipmentsCreated}");
+#endregion
+
 
 #endregion
 #region OOP04 , PART01 ,Q01

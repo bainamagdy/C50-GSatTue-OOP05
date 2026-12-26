@@ -140,7 +140,15 @@ namespace C50_GSatTue_OOP01
             Destination = new DeliveryAddress(city, street, buildingNumber);
             TrackingStatus = status;
 
+            #region OOP05,PART02,Q04
+            TotalShipmentsCreated++;
+            #endregion
+
         }
+
+        #region OOP05,PART02,Q04
+        public static int TotalShipmentsCreated = 0;
+        #endregion
 
 
         #endregion
