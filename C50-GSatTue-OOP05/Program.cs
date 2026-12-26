@@ -138,6 +138,108 @@ Console.WriteLine($"shipment1 and shipment3 same object: {ReferenceEquals(shipme
 
 
 
+#region OOP05,PART01,Q01
+
+// a) What happens when you assign one object variable to another object variable?
+// The reference of the first object is copied to the second variable.
+// Both variables refer to the same object in the Heap.
+
+// b) Does assigning one object to another create a new object? Explain.
+// No, it doesn't, because objects are reference types.
+// It copies the reference, not the object itself.
+// Both variables refer to the same object in the Heap.
+
+// c) What is the difference between copying an object and copying its reference?
+// Copying an object creates a new object in a different memory location in the Heap,
+// with the same data as the original object.
+// Copying the reference means both variables refer to the same object in the Heap,
+// so changes made through one variable will affect the same object seen by the other variable.
+#endregion
+
+#region OOP05,PART01,Q02
+// a) What is a Shallow Copy?
+// Shallow Copy creates a new object in a different memory location in the Heap,
+// but copies the reference-type members as references only.
+
+// b) What is a Deep Copy?
+// Deep Copy creates a new object in a different memory location in the Heap,
+// and also creates separate copies of its reference-type members.
+
+// c) What happens to reference-type members when a Shallow Copy is created?
+// Their references are copied, so both objects refer to the same nested objects in the Heap.
+
+// d) What happens to reference-type members when a Deep Copy is created?
+// New copies of the reference-type members are created in different memory locations in the Heap,
+// so each object has its own separate nested objects.
+
+// e) Give one situation where Deep Copy would be safer than Shallow Copy.
+// Deep Copy is safer when an object contains reference-type members,
+// and we need to modify the copied object without affecting the original object.
+// Because Deep Copy creates separate copies of nested objects,
+// while Shallow Copy copies only the references to them.
+#endregion
+
+
+#region OOP05,PART01,Q03
+// a) What is a static field, and how is it different from an instance field?
+// A static field belongs to the class itself, not to a specific object.
+// It is shared by all instances of the class.
+// It is created only once and exists as long as the type is loaded.
+// An instance field belongs to each object, so every object has its own copy.
+
+// b) What is a static method? Can a static method directly access instance members?
+// A static method belongs to the class itself, not to a specific object.
+// We can call it using the class name without creating an object.
+// A static method cannot directly access instance members because
+// it does not belong to a specific object.
+
+// c) What is a static constructor, and when is it executed?
+// A static constructor is used to initialize static members.
+// It is executed automatically only once before the type is used for the first time.
+// It does not take parameters and cannot have an access modifier.
+
+// d) What is a static class? Can you create an object from a static class?
+// A static class is a class that contains only static members.
+// We cannot create an object from a static class.
+// We access its members directly using the class name.
+#endregion
+
+
+#region OOP05,PART01,Q04
+
+// a) What is an Extension Method?
+// An Extension Method allows us to add new methods to an existing type
+// without modifying its original source code.
+// It must be a static method inside a non-generic static class.
+
+// b) What keyword must be used in the first parameter of an extension method?
+// The "this" keyword must be used in the first parameter.
+
+// c) Where must an extension method be declared?
+// It must be declared inside  static class.
+
+// d) Can an extension method access private members of the class it extends?
+// No, it cannot directly access private members of the class it extends.
+// It can only access public members through the instance parameter.
+#endregion
+
+
+#region OOP05,PART01,Q05
+// a) What is a Partial Class?
+// A Partial Class allows us to split one class into multiple files.
+// All files represent the same class.
+
+// b) Why would a developer split one class into multiple files?
+// To organize the code, make it easier to maintain,
+// and allow multiple developers to work on different parts of the same class.
+
+// c) What is a Partial Method?
+// A Partial Method is a method declared in one part of a partial class
+// and optionally implemented in another part of the same partial class.
+
+// d) What happens if a declared partial method has no implementation?
+// the compiler removes its declaration and all calls to it.
+#endregion
 
 
 
