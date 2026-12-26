@@ -18,8 +18,15 @@ namespace C50_GSatTue_OOP01
         public void UpdateTrackingStatus(Status newStatus)
         {
             if (Enum.IsDefined(newStatus))
+            {
                 TrackingStatus = newStatus;
+                OnTrackingStatusChanged(GetStatusText(newStatus));
+            }
         }
+
+        #region OOP05,PART02,Q10
+        partial void OnTrackingStatusChanged(string newStatus);
+        #endregion
 
         protected string GetStatusText(Status status) => status switch
         {
