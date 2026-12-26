@@ -118,6 +118,23 @@ Console.WriteLine($"After change - shipment1 address: {shipment1.Destination.Get
 Console.WriteLine($"After change - shallowCopy address: {shallowCopy.Destination.GetFullAddress()}");
 #endregion
 
+#region OOP05,PART02,Q03
+Console.WriteLine("==========================================");
+Console.WriteLine("Deep Copy");
+
+StandardShipment originalShipment = new StandardShipment(
+    "SH004", "Monitor", 4, 90, "Cairo", "Nasr City", 10, Status.Ready);
+Shipment deepCopy = originalShipment.DeepCopy();
+
+Console.WriteLine($"Before change - Original: {originalShipment.Destination.City} | Copied: {deepCopy.Destination.City}");
+
+deepCopy.Destination.City = "Giza";
+
+Console.WriteLine($"After changing copied address - Original: {originalShipment.Destination.City} | Copied: {deepCopy.Destination.City}");
+Console.WriteLine($"Same Shipment object? {ReferenceEquals(originalShipment, deepCopy)}");
+Console.WriteLine($"Same DeliveryAddress object? {ReferenceEquals(originalShipment.Destination, deepCopy.Destination)}");
+#endregion
+
 
 #endregion
 #region OOP04 , PART01 ,Q01

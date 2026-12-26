@@ -169,6 +169,18 @@ namespace C50_GSatTue_OOP01
         }
         #endregion
 
+        #region OOP05,PART02,Q03
+        public Shipment DeepCopy()
+        {
+            Shipment copy = (Shipment)MemberwiseClone();
+            copy.Destination = new DeliveryAddress(
+                Destination.City,
+                Destination.Street,
+                Destination.BuildingNumber);
+            return copy;
+        }
+        #endregion
+
         //public virtual void PrintShipment()
         //{
         //    Console.WriteLine($"shipment data is TrackingCode: {TrackingCode}" +
