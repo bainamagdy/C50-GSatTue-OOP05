@@ -1,4 +1,4 @@
-﻿using C50_GSatTue_OOP01;
+using C50_GSatTue_OOP01;
 using C50_GSatTue_OOP02;
 using C50_GSatTue_OOP03;
 using C50_GSatTue_OOP04;
@@ -95,6 +95,27 @@ Console.WriteLine($"shipment2 description: {shipment2.Description}");
 Console.WriteLine($"shipment3 description: {shipment3.Description}");
 Console.WriteLine($"shipment1 and shipment2 same object: {ReferenceEquals(shipment1, shipment2)}");
 Console.WriteLine($"shipment1 and shipment3 same object: {ReferenceEquals(shipment1, shipment3)}");
+#endregion
+
+#region OOP05,PART02,Q02
+Console.WriteLine("==========================================");
+Console.WriteLine("Shallow Copy");
+
+Shipment shallowCopy = shipment1.ShallowCopy();
+
+Console.WriteLine($"shipment1 and shallowCopy same object: {ReferenceEquals(shipment1, shallowCopy)}");
+Console.WriteLine($"Destination same object: {ReferenceEquals(shipment1.Destination, shallowCopy.Destination)}");
+
+Console.WriteLine($"Before change - shipment1 address: {shipment1.Destination.GetFullAddress()}");
+Console.WriteLine($"Before change - shallowCopy address: {shallowCopy.Destination.GetFullAddress()}");
+
+// Changing the address through shallowCopy also affects shipment1 because both reference the same DeliveryAddress object.
+shallowCopy.Destination.City = "Alexandria";
+shallowCopy.Destination.Street = "Stanley";
+shallowCopy.Destination.BuildingNumber = 25;
+
+Console.WriteLine($"After change - shipment1 address: {shipment1.Destination.GetFullAddress()}");
+Console.WriteLine($"After change - shallowCopy address: {shallowCopy.Destination.GetFullAddress()}");
 #endregion
 
 

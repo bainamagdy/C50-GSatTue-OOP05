@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Security.Cryptography.X509Certificates;
 using System.Text;
@@ -11,7 +11,9 @@ namespace C50_GSatTue_OOP01
 • BuildingNumber of type int.
 • A constructor that initializes all fields.
 • A GetFullAddress() method that returns the complete address as one string.*/
-    public struct  DeliveryAddress
+    #region OOP05,PART02,Q02
+    public class DeliveryAddress
+    #endregion
     {
         public string City;
         public string Street;

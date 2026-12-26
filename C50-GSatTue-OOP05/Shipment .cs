@@ -1,4 +1,4 @@
-﻿using C50_GSatTue_OOP04;
+using C50_GSatTue_OOP04;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
@@ -160,6 +160,13 @@ namespace C50_GSatTue_OOP01
         #region OOP05,PART02,Q01
         // A derived shipment creates a new object of its own type.
         public abstract Shipment CopyShipment();
+        #endregion
+
+        #region OOP05,PART02,Q02
+        public Shipment ShallowCopy()
+        {
+            return (Shipment)MemberwiseClone();
+        }
         #endregion
 
         //public virtual void PrintShipment()
