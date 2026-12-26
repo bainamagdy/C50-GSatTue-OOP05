@@ -1,4 +1,4 @@
-﻿using C50_GSatTue_OOP01;
+using C50_GSatTue_OOP01;
 using C50_GSatTue_OOP04;
 using System;
 using System.Collections.Generic;
@@ -85,13 +85,6 @@ namespace C50_GSatTue_OOP02
         public virtual void  GenerateCustomsReport()
         {
 
-        }
-
-        public string GetTrackingStatus()
-        {
-            return TrackingStatus == Status.Delivered
-                ? $"Shipment {TrackingCode} has been {GetStatusText(TrackingStatus)}."
-                : $"Shipment {TrackingCode} is {GetStatusText(TrackingStatus)}.";
         }
 
         public decimal CalculateInsurance()

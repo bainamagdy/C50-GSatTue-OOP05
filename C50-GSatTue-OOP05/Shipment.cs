@@ -6,7 +6,9 @@ using System.Text;
 
 namespace C50_GSatTue_OOP01
 { 
-    public abstract class Shipment
+    #region OOP05,PART02,Q09
+    public abstract partial class Shipment
+    #endregion
     {
         #region Q02.1
         /*
@@ -20,7 +22,6 @@ namespace C50_GSatTue_OOP01
         private string description;
         private decimal weight;
         private decimal deliveryFee;
-        public Status TrackingStatus { get; }
 
         public DeliveryAddress Destination { get; private set; }
 
@@ -249,14 +250,5 @@ namespace C50_GSatTue_OOP01
 
 
         #endregion
-
-
-        protected string GetStatusText(Status status) => status switch
-        {
-            Status.Ready => "Ready",
-            Status.OutForDelivery => "Out for Delivery",
-            Status.Delivered => "Delivered",
-            _ => throw new ArgumentOutOfRangeException(nameof(status))
-        };
     }
 }

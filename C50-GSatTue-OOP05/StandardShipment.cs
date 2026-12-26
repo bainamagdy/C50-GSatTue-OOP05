@@ -1,4 +1,4 @@
-﻿using C50_GSatTue_OOP01;
+using C50_GSatTue_OOP01;
 using C50_GSatTue_OOP04;
 using System;
 using System.Collections.Generic;
@@ -39,13 +39,6 @@ namespace C50_GSatTue_OOP02
                 Destination.City, Destination.Street, Destination.BuildingNumber, TrackingStatus);
         }
         #endregion
-
-        public string GetTrackingStatus()
-        {
-            return TrackingStatus == Status.Delivered
-                ? $"Shipment {TrackingCode} has been {GetStatusText(TrackingStatus)}."
-                : $"Shipment {TrackingCode} is {GetStatusText(TrackingStatus)}.";
-        }
 
         public decimal CalculateInsurance()
         {

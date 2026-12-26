@@ -161,6 +161,14 @@ Console.WriteLine(internationalShipment.GetSummary());
 Console.WriteLine($"Is SH003 Delivered? {internationalShipment.IsDelivered()}");
 #endregion
 
+#region OOP05,PART02,Q09
+DeliveryUtilities.PrintSeparator();
+Console.WriteLine("Partial Shipment Class - Tracking");
+Console.WriteLine(extraShipment.GetTrackingStatus());
+extraShipment.UpdateTrackingStatus(Status.OutForDelivery);
+Console.WriteLine(extraShipment.GetTrackingStatus());
+#endregion
+
 #endregion
 #region OOP04 , PART01 ,Q01
 //a) What is Abstraction in Object-Oriented Programming?
