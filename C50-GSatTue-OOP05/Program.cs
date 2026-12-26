@@ -152,6 +152,15 @@ DeliveryUtilities.PrintSeparator();
 Console.WriteLine($"Total Shipments Created : {Shipment.GetTotalShipmentsCreated()}");
 #endregion
 
+#region OOP05,PART02,Q08
+DeliveryUtilities.PrintSeparator();
+Console.WriteLine("Extension Methods");
+Console.WriteLine(shipment1.GetSummary());
+Console.WriteLine($"Is SH001 Delivered? {shipment1.IsDelivered()}");
+Console.WriteLine(internationalShipment.GetSummary());
+Console.WriteLine($"Is SH003 Delivered? {internationalShipment.IsDelivered()}");
+#endregion
+
 #endregion
 #region OOP04 , PART01 ,Q01
 //a) What is Abstraction in Object-Oriented Programming?
