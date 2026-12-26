@@ -146,6 +146,10 @@ StandardShipment extraShipment = new StandardShipment(
 Console.WriteLine($"Total shipments created after adding SH005: {Shipment.TotalShipmentsCreated}");
 #endregion
 
+#region OOP05,PART02,Q06
+Console.WriteLine("==========================================");
+Console.WriteLine($"Total Shipments Created : {Shipment.GetTotalShipmentsCreated()}");
+#endregion
 
 #endregion
 #region OOP04 , PART01 ,Q01

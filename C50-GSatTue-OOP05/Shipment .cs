@@ -158,6 +158,13 @@ namespace C50_GSatTue_OOP01
         }
         #endregion
 
+        #region OOP05,PART02,Q06
+        public static int GetTotalShipmentsCreated()
+        {
+            return TotalShipmentsCreated;
+        }
+        #endregion
+
 
         #endregion
 
