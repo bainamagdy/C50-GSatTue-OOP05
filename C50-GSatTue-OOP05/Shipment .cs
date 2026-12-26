@@ -147,7 +147,15 @@ namespace C50_GSatTue_OOP01
         }
 
         #region OOP05,PART02,Q04
-        public static int TotalShipmentsCreated = 0;
+        public static int TotalShipmentsCreated;
+        #endregion
+
+        #region OOP05,PART02,Q05
+        static Shipment()
+        {
+            TotalShipmentsCreated = 0;
+            Console.WriteLine("Shipment System Initialized");
+        }
         #endregion
 
 
